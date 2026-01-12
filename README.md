@@ -147,14 +147,6 @@ This project demonstrates how unsupervised machine learning can uncover hidden s
 
 ---
 
-## 📌 Future Enhancements
-- Include multiple artists for broader insights
-- Add lyrics-based NLP features
-- Experiment with DBSCAN or Gaussian Mixture Models
-- Integrate user listening behavior for hybrid recommendations
-
----
-
 ## 👤 Author
 **Prakhar Srivastava**  
 Aspiring Data Scientist & Business Analyst | Machine Learning, Deep Learning & Generative AI Enthusiast 
